@@ -6,7 +6,15 @@ Una collezione di software local first, che funzionano principalmente offline, p
 
 I software sono suddivisi in cartelle: ogni cartella fa riferimento a una figura che lavora nella scuola e contiene una sottocartella per ciascun software.
 
-L'elenco delle figure è in corso di definizione.
+| Cartella | Contenuto |
+|---|---|
+| [docenti](docenti/) | Software per la didattica, le verifiche e la valutazione. |
+| [docenti-sostegno](docenti-sostegno/) | Software per il supporto al PEI, i materiali semplificati e le osservazioni. |
+| [tecnici-laboratorio](tecnici-laboratorio/) | Software per gli assistenti tecnici: inventario, manutenzioni e prenotazione dei laboratori. |
+| [collaboratori-scolastici](collaboratori-scolastici/) | Software per il personale ausiliario: turni, visitatori e segnalazioni. |
+| [amministrativi](amministrativi/) | Software per gli assistenti amministrativi e il DSGA: scadenze, modelli di documenti e controllo dei dati. |
+| [dirigenti](dirigenti/) | Software per il dirigente scolastico e i suoi collaboratori: sostituzioni, impegni e circolari. |
+| [comuni](comuni/) | Software utili a più figure della scuola. |
 
 ## Principi
 
