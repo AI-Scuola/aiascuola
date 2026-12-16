@@ -4,7 +4,7 @@ Una collezione di software local first, che funzionano principalmente offline, p
 
 ## Organizzazione
 
-I software sono suddivisi in cartelle: ogni cartella fa riferimento a una figura che lavora nella scuola e contiene una sottocartella per ciascun software.
+Ogni software ha il proprio repository. Questo è l'indice: ogni cartella corrisponde a una figura che lavora nella scuola ed elenca i software che le servono, con i link per scaricarli. Un software utile a più figure compare in più elenchi.
 
 | Cartella | Contenuto |
 |---|---|
@@ -16,6 +16,24 @@ I software sono suddivisi in cartelle: ogni cartella fa riferimento a una figura
 | [dirigenti](dirigenti/) | Software per il dirigente scolastico e i suoi collaboratori: sostituzioni, impegni e circolari. |
 | [comuni](comuni/) | Software utili a più figure della scuola. |
 
+## Software disponibili
+
+| Software | A cosa serve | Per chi | |
+|---|---|---|---|
+| [Regia Schermo](https://github.com/AI-Scuola/regia-schermo) | Alterna Rai News 24 e un calendario Google su uno schermo esterno. | [Dirigenti](dirigenti/) | [Scarica](https://github.com/AI-Scuola/regia-schermo/archive/refs/heads/main.zip) |
+| [Verbali Riunioni](https://github.com/AI-Scuola/verbali-riunioni) | Porta dalla registrazione di una riunione al verbale in Word, con i nomi protetti. | [Dirigenti](dirigenti/) | [Scarica](https://github.com/AI-Scuola/verbali-riunioni/archive/refs/heads/main.zip) |
+
+Dopo il download estrai lo ZIP e segui il README del software.
+
+## Aggiungere un software
+
+1. Crea un repository con il nome del software, senza la figura: per esempio `regia-schermo`.
+2. Assegna le etichette (topic) `aiascuola` e quelle delle figure a cui serve, per esempio `docenti`.
+3. Copia da qui `.gitignore`, `.githooks` e `Attiva sincronizzazione.bat`.
+4. Aggiungi il software alla tabella qui sopra e alla pagina di ogni figura.
+
+Tutti i repository della raccolta: [etichetta aiascuola](https://github.com/search?q=user%3AAI-Scuola+topic%3Aaiascuola&type=repositories).
+
 ## Principi
 
 - **Local first**: i dati restano sul computer di chi usa il software.
@@ -24,7 +42,7 @@ I software sono suddivisi in cartelle: ogni cartella fa riferimento a una figura
 
 ## Sincronizzazione con GitHub
 
-Su ogni computer, dopo aver clonato il repository, fai doppio clic una volta su `Attiva sincronizzazione.bat`. Da quel momento ogni commit scarica le novità da GitHub (pull) e carica le tue (push), su qualsiasi branch.
+Vale per questo repository e per quelli dei software. Su ogni computer, dopo aver clonato un repository, fai doppio clic una volta su `Attiva sincronizzazione.bat`. Da quel momento ogni commit scarica le novità da GitHub (pull) e carica le tue (push), su qualsiasi branch.
 
 - Se manca la connessione o c'è un conflitto, il commit resta sul computer e compare un avviso.
 - Il repository è pubblico: i commit con cartelle `dati` o `dati-locali`, file `.env`, registrazioni audio, database o backup dell'archivio dei nomi non vengono caricati. È un controllo sui nomi dei file, non sul contenuto.

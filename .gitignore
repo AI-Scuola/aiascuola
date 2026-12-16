@@ -1,5 +1,7 @@
 # Dati locali e riservati: non vanno mai pubblicati
 dati-locali/
+dati/
+modelli/
 *.sqlite
 *.sqlite3
 *.db

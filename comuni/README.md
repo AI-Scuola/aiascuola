@@ -2,4 +2,4 @@
 
 Software utili a più figure della scuola.
 
-Ogni software ha la propria sottocartella.
+Non ci sono ancora software in questo elenco.

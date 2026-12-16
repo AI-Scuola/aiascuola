@@ -2,4 +2,4 @@
 
 Software per gli assistenti tecnici: inventario, manutenzioni e prenotazione dei laboratori.
 
-Ogni software ha la propria sottocartella.
+Non ci sono ancora software in questo elenco.

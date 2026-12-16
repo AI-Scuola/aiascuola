@@ -2,4 +2,4 @@
 
 Software per il personale ausiliario: turni, visitatori e segnalazioni.
 
-Ogni software ha la propria sottocartella.
+Non ci sono ancora software in questo elenco.

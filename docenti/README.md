@@ -2,4 +2,4 @@
 
 Software per la didattica, le verifiche e la valutazione.
 
-Ogni software ha la propria sottocartella.
+Non ci sono ancora software in questo elenco.
