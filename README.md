@@ -22,6 +22,8 @@ Ogni software ha il proprio repository. Questo è l'indice: ogni cartella corris
 |---|---|---|---|
 | [Regia Schermo](https://github.com/AI-Scuola/regia-schermo) | Alterna Rai News 24 e un calendario Google su uno schermo esterno. | [Dirigenti](dirigenti/) | [Scarica](https://github.com/AI-Scuola/regia-schermo/archive/refs/heads/main.zip) |
 | [Verbali Riunioni](https://github.com/AI-Scuola/verbali-riunioni) | Porta dalla registrazione di una riunione al verbale in Word, con i nomi protetti. | [Dirigenti](dirigenti/) | [Scarica](https://github.com/AI-Scuola/verbali-riunioni/archive/refs/heads/main.zip) |
+| [Anonimizzatore Dati Studenti](https://github.com/AI-Scuola/anonimizzatore-studenti) | Sostituisce nomi e date degli studenti con codici in file Excel e Word, per usare un'AI, e poi li ripristina. | [Amministrativi](amministrativi/) | [Scarica](https://github.com/AI-Scuola/anonimizzatore-studenti/archive/refs/heads/main.zip) |
+| [Anonimizzatore Domande Docenti](https://github.com/AI-Scuola/anonimizzatore-domande) | Sostituisce i dati personali nelle domande dei docenti, per preparare con un'AI le richieste di verifica dei titoli, e poi li ripristina. | [Amministrativi](amministrativi/) | [Scarica](https://github.com/AI-Scuola/anonimizzatore-domande/archive/refs/heads/main.zip) |
 
 Dopo il download estrai lo ZIP e segui il README del software.
 
