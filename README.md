@@ -1,6 +1,6 @@
 # AIA Scuola
 
-Una collezione di software local first, che funzionano principalmente offline, per facilitare le attività lavorative all'interno di una scuola superiore.
+Una collezione di software local first, che funzionano principalmente offline, per facilitare le attività lavorative all'interno delle scuole pubbliche italiane. Il progetto nasce da un percorso di formazione organizzato al Liceo Classico e Scienze Umane N.Rosa (Susa) e Liceo Scientifico e Artistico Statale Norberto Rosa (Bussoleno).
 
 ## Organizzazione
 
@@ -21,3 +21,5 @@ I software sono suddivisi in cartelle: ogni cartella fa riferimento a una figura
 - **Local first**: i dati restano sul computer di chi usa il software.
 - **Offline**: le funzioni principali non richiedono una connessione a Internet.
 - **Nessun dato reale nel repository**: solo dati di esempio inventati, mai dati di studenti, famiglie o personale.
+
+## Credits e Licenze
