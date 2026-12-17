@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Immagine coordinata – AI a Scuola</title>
+<link rel="icon" href="logo/simbolo.png">
+<link rel="stylesheet" href="stile.css">
+<style>
+/* Solo l'impaginazione di queste tavole: i componenti stanno in stile.css */
+main > section { padding-block: 2.75rem 0; }
+main h2 { font-size: 1.75rem; margin-bottom: .5rem; }
+main h3 { margin: 2rem 0 .75rem; }
+main p { max-width: 42rem; margin: 0 0 1rem; }
+code { font: .875rem var(--codice); }
+.testo-testata { padding-block: 2.5rem 1rem; }
+.colori { display: grid; grid-template-columns: repeat(auto-fit, minmax(10.5rem, 1fr)); }
+.camp { display: grid; align-content: end; min-height: 9rem; padding: 1rem; }
+.istituzionali { box-shadow: inset 0 0 0 1px var(--filo); }
+.logo { display: grid; grid-template-columns: repeat(auto-fit, minmax(15rem, 1fr)); }
+.logo div { display: grid; place-items: center; min-height: 12rem; padding: 2rem; }
+.logo img { max-width: 100%; height: 6rem; }
+.figure { position: relative; display: grid; grid-template-columns: repeat(7, 1fr); gap: .5rem; margin: 0; padding: 0; list-style: none; }
+.figure li { position: relative; display: grid; justify-items: center; align-content: start; gap: .5rem; text-align: center; font-weight: 600; line-height: 1.2; }
+.figure li + li::before { content: ""; position: absolute; z-index: -1; top: calc(2rem - 1.5px); right: 50%; width: calc(100% + .5rem); height: 3px; background: var(--filo); }
+.campione { margin: 0 0 .25rem; font: 700 clamp(2rem, 6vw, 3.5rem)/1.1 var(--titoli); color: var(--petrolio); }
+.campione.corpo { font-family: var(--corpo); font-weight: 400; color: var(--testo); }
+.caratteri, .due { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 22rem), 1fr)); gap: 2rem; }
+.riga { display: flex; flex-wrap: wrap; gap: .75rem; }
+.pila { display: grid; gap: .75rem; align-content: start; }
+.finestra { border: 1px solid var(--filo); }
+.finestra .nr-largo { padding-inline: 1.5rem; }
+.lavoro { display: grid; gap: 1.5rem; padding: 1.75rem 1.5rem 2rem; }
+.lavoro h3 { margin: 0; font-size: 1.375rem; }
+.foglio { max-width: 34rem; padding: 2.5rem; background: #fff; box-shadow: var(--ombra); font: 11pt/1.45 Calibri, sans-serif; }
+.foglio img { height: 15mm; margin-bottom: 1.5rem; }
+.foglio h4 { margin: 1rem 0 .25rem; font: 700 13pt/1.3 var(--titoli); color: var(--petrolio); }
+.foglio h4:first-of-type { font-size: 16pt; }
+.banco { padding: 2rem; background: var(--velo); }
+@media (max-width: 48rem) {
+  .figure { grid-template-columns: repeat(2, 1fr); gap: 1.25rem; }
+  .figure li + li::before { display: none; }
+}
+</style>
+</head>
+<body>
+<header>
+  <div class="nr-barra"><div class="nr-largo"><img src="logo/logo.png" alt="Liceo Norberto Rosa"><a class="nr-fine" href="README.md">Regole</a></div></div>
+  <div class="nr-testata nr-scuro"><div class="nr-largo testo-testata">
+    <h1>Immagine coordinata</h1>
+    <p>Come si presentano i software e i servizi di AI a Scuola. Le regole sono nel README, qui si vedono applicate.</p>
+  </div></div>
+</header>
+<main class="nr-largo">
+
+<section>
+  <h2>Logo</h2>
+  <p>A colori sul chiaro, bianco sullo scuro. Il simbolo da solo sotto i 40 px di altezza.</p>
+  <div class="logo">
+    <div style="background:var(--velo)"><img src="logo/logo.png" alt="Logo a colori"></div>
+    <div style="background:var(--petrolio)"><img src="logo/logo-bianco.png" alt="Logo bianco"></div>
+    <div style="background:var(--notte)"><img src="logo/simbolo-bianco.png" alt="Simbolo bianco"></div>
+  </div>
+</section>
+
+<section>
+  <h2>Colori</h2>
+  <p>Il petrolio del logo guida. Testi e superfici restano neutri.</p>
+  <div class="colori istituzionali">
+    <div class="camp" style="background:var(--petrolio);color:#fff"><b>Petrolio</b><code>--petrolio</code><code>#105d71</code></div>
+    <div class="camp" style="background:var(--petrolio-scuro);color:#fff"><b>Petrolio scuro</b><code>--petrolio-scuro</code><code>#0b4252</code></div>
+    <div class="camp" style="background:var(--testo);color:#fff"><b>Testo</b><code>--testo</code><code>#17324d</code></div>
+    <div class="camp" style="background:var(--tenue);color:#fff"><b>Testo secondario</b><code>--tenue</code><code>#455b71</code></div>
+    <div class="camp" style="background:var(--filo);color:var(--testo)"><b>Filo</b><code>--filo</code><code>#cfdde3</code></div>
+    <div class="camp" style="background:var(--velo);color:var(--testo)"><b>Velo</b><code>--velo</code><code>#eef4f6</code></div>
+  </div>
+  <div class="colori">
+    <div class="camp" style="background:var(--notte);color:#fff"><b>Notte</b><code>--notte</code><code>#0b1733</code></div>
+    <div class="camp" style="background:var(--cielo);color:#fff"><b>Cielo</b><code>--cielo</code><code>#14527c</code></div>
+    <div class="camp" style="background:var(--orizzonte);color:var(--testo)"><b>Orizzonte</b><code>--orizzonte</code><code>#7cc6dc</code></div>
+  </div>
+  <h3>Figure della scuola</h3>
+  <p>Colori accesi solo nei dischi, sempre con icona e nome.</p>
+  <ul class="figure">
+    <li><span class="nr-disco" style="--colore:var(--docenti)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 6c-2-1.6-5-2-9-2v14c4 0 7 .4 9 2 2-1.6 5-2 9-2V4c-4 0-7 .4-9 2zM12 6v14"/></svg></span><span>Docenti</span><code>#22a7ff</code></li>
+    <li><span class="nr-disco" style="--colore:var(--docenti-sostegno)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 20C5 15 3 12 3 8.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 9 1.5C21 12 19 15 12 20z"/></svg></span><span>Docenti di sostegno</span><code>#ff3db0</code></li>
+    <li><span class="nr-disco" style="--colore:var(--tecnici-laboratorio)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3M7 15h10"/></svg></span><span>Tecnici di laboratorio</span><code>#55d010</code></li>
+    <li><span class="nr-disco" style="--colore:var(--collaboratori-scolastici)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 8.5a4.5 4.5 0 1 0-4.5 4.5A4.5 4.5 0 0 0 13 8.5zM11.7 11.7 21 21M17 17l2.5-2.5"/></svg></span><span>Collaboratori scolastici</span><code>#ffa005</code></li>
+    <li><span class="nr-disco" style="--colore:var(--amministrativi)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"/></svg></span><span>Amministrativi</span><code>#ffe400</code></li>
+    <li><span class="nr-disco" style="--colore:var(--dirigenti)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4M8 14h3M14 14h2"/></svg></span><span>Dirigenti</span><code>#ff6a2b</code></li>
+    <li><span class="nr-disco" style="--colore:var(--comuni)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM2.5 20c0-4 3-6 6.5-6s6.5 2 6.5 6M16 4.5a3.5 3.5 0 0 1 0 6M18 14.5c2.2.8 3.5 2.6 3.5 5.5"/></svg></span><span>Comuni</span><code>#5fd3d6</code></li>
+  </ul>
+</section>
+
+<section>
+  <h2>Caratteri</h2>
+  <div class="caratteri">
+    <div><p class="campione">Century Gothic</p><p>Titoli e nomi dei software, in grassetto. Dove non è installato subentra Titillium Web.</p></div>
+    <div><p class="campione corpo">Titillium Web</p><p>Tutto il resto: 400 per il testo, <span style="font-weight:600">600 per etichette e bottoni</span>, <b>700 per le evidenze</b>.</p></div>
+  </div>
+</section>
+
+<section>
+  <h2>Componenti</h2>
+  <div class="due">
+    <div>
+      <h3>Bottoni</h3>
+      <div class="riga"><button class="nr-bottone primario">Crea il verbale</button><button class="nr-bottone">Scegli un file</button><button class="nr-bottone grave">Elimina la riunione</button><button class="nr-bottone" disabled>Esporta</button></div>
+      <h3>Campi</h3>
+      <div class="pila">
+        <label class="nr-campo">Titolo della riunione <input value="Consiglio di classe 3B"><small>Compare nell'intestazione del verbale.</small></label>
+        <label class="nr-campo">Data <input value="31/02/2027" aria-invalid="true" aria-describedby="e1"><small class="errore" id="e1">Questa data non esiste. Scrivi un giorno da 1 a 28.</small></label>
+      </div>
+    </div>
+    <div>
+      <h3>Messaggi</h3>
+      <div class="pila">
+        <div class="nr-messaggio">I dati restano su questo computer.</div>
+        <div class="nr-messaggio riuscito"><strong>Verbale creato</strong>Lo trovi nella cartella Documenti.</div>
+        <div class="nr-messaggio attenzione"><strong>Due nomi da controllare</strong>Verificali prima di copiare il testo.</div>
+        <div class="nr-messaggio errore"><strong>Il file non si apre</strong>È protetto da password: salvane una copia senza e riprova.</div>
+      </div>
+      <h3>Scheda</h3>
+      <a class="nr-scheda" href="#scheda" id="scheda"><strong>Regia Schermo</strong><span>Alterna Rai News 24 e un calendario Google su uno schermo esterno.</span><span class="nr-tenue">Per: Dirigenti</span></a>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Un software</h2>
+  <p>La barra dice di chi è e per chi è. Sotto, subito il lavoro da fare.</p>
+  <div class="finestra">
+    <div class="nr-barra"><div class="nr-largo"><img src="logo/logo.png" alt="Liceo Norberto Rosa"><span class="nr-filo"></span><span class="nr-disco" style="--colore:var(--dirigenti)"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v14H4zM4 10h16M8 3v4M16 3v4M8 14h3M14 14h2"/></svg></span><span class="nr-nome">Verbali Riunioni</span></div></div>
+    <div class="lavoro">
+      <ol class="nr-passi"><li class="fatto">Registrazione</li><li class="fatto">Nomi</li><li aria-current="step">Controllo</li><li>Verbale</li></ol>
+      <h3>Controlla i nomi trovati</h3>
+      <table class="nr-tabella">
+        <thead><tr><th>Nome</th><th>Sostituito con</th><th class="numero">Volte</th></tr></thead>
+        <tbody><tr><td>Anna Esempio</td><td><code>DOCENTE_1</code></td><td class="numero">12</td></tr><tr><td>Luca Prova</td><td><code>STUDENTE_1</code></td><td class="numero">4</td></tr></tbody>
+      </table>
+      <div class="riga"><button class="nr-bottone primario">Conferma i nomi</button><button class="nr-bottone">Aggiungi un nome</button></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Un documento</h2>
+  <p>Logo, titoli petrolio e testo semplice. Dischi e illustrazioni restano fuori dagli atti.</p>
+  <div class="banco"><div class="foglio">
+    <img src="logo/logo.png" alt="Liceo Norberto Rosa">
+    <h4>Verbale del Consiglio di classe 3B</h4>
+    <p>Il giorno 14 gennaio 2027, alle ore 15:00, si riunisce il Consiglio della classe 3B.</p>
+    <h4>1. Andamento didattico</h4>
+    <p>La coordinatrice illustra la situazione della classe.</p>
+  </div></div>
+</section>
+</main>
+<footer class="nr-piede nr-scuro"><div class="nr-largo"><a href="https://www.liceonorbertorosa.edu.it/">Sito del Liceo Norberto Rosa</a></div></footer>
+</body>
+</html>

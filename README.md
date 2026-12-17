@@ -50,6 +50,10 @@ Le tabelle di questa pagina, i README delle cartelle e `home/index.html` sono ge
 
 Tutti i repository della raccolta: [etichetta aiascuola](https://github.com/search?q=user%3AAI-Scuola+topic%3Aaiascuola&type=repositories).
 
+## Immagine coordinata
+
+Logo, colori, caratteri e componenti comuni a tutti i software sono in [immagine-coordinata](immagine-coordinata/). Ogni nuovo software parte da lì.
+
 ## Principi
 
 - **Local first**: i dati restano sul computer di chi usa il software.

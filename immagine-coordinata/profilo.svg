@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 210">
+  <!-- Arco di Augusto -->
+  <path fill="#ff9f05" d="M520 40h190v170h-42v-70a53 53 0 0 0-106 0v70h-42z"/>
+  <path fill="#ff5206" d="M552 210v-70a63 63 0 0 1 126 0v70h-10v-70a53 53 0 0 0-106 0v70z"/>
+  <path fill="#cc2600" d="M508 70h214l-8 16H516zM512 34h206v8H512z"/>
+  <!-- Montagna -->
+  <path fill="#105d71" d="M640 210 790 140l70-22 60-48 34-12 32-44 30 34 44 20 50 54 90 26v62z"/>
+  <path fill="#8bb0bf" d="m986 14 30 34-24 26-30-4-42 34-60 14 60-48 34-12z"/>
+  <path fill="#3f8499" d="m1060 68 50 54 90 26v62H980l50-70z"/>
+  <!-- Sacra di San Michele -->
+  <path fill="#8ab93f" d="M0 130h60V84h52v-8h40V42l38-20 38 20v34h26v60l76 34 60 40H0z"/>
+  <path fill="#5a931b" d="M152 42l38-20 38 20v94h-76zM0 150l60-20h54l30 14h130l90 40 30 26H0z"/>
+  <path fill="#8ab93f" d="M180 136V92a10 10 0 0 1 20 0v44zM186 66V54a4 4 0 0 1 8 0v12z"/>
+</svg>
