@@ -1,0 +1,9 @@
+[
+  { "etichetta": "docenti", "nome": "Docenti", "descrizione": "Software per la didattica, le verifiche e la valutazione." },
+  { "etichetta": "docenti-sostegno", "nome": "Docenti di sostegno", "descrizione": "Software per il supporto al PEI, i materiali semplificati e le osservazioni." },
+  { "etichetta": "tecnici-laboratorio", "nome": "Tecnici di laboratorio", "descrizione": "Software per gli assistenti tecnici: inventario, manutenzioni e prenotazione dei laboratori." },
+  { "etichetta": "collaboratori-scolastici", "nome": "Collaboratori scolastici", "descrizione": "Software per il personale ausiliario: turni, visitatori e segnalazioni." },
+  { "etichetta": "amministrativi", "nome": "Amministrativi", "descrizione": "Software per gli assistenti amministrativi e il DSGA: scadenze, modelli di documenti e controllo dei dati." },
+  { "etichetta": "dirigenti", "nome": "Dirigenti", "descrizione": "Software per il dirigente scolastico e i suoi collaboratori: sostituzioni, impegni e circolari." },
+  { "etichetta": "comuni", "nome": "Comuni", "descrizione": "Software utili a più figure della scuola." }
+]

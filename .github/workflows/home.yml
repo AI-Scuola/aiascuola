@@ -1,0 +1,54 @@
+name: Aggiorna home page
+
+on:
+  schedule:
+    - cron: '17 * * * *' # ogni ora
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+  actions: write
+
+concurrency:
+  group: home
+
+jobs:
+  home:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment:
+      name: github-pages
+      url: ${{ steps.pagina.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: main
+      - name: Rigenera home page ed elenchi
+        run: node home/aggiorna.mjs
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+      - name: Salva le modifiche
+        run: |
+          git add -A
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Aggiorna la home page con i repository attuali'
+          git pull --rebase
+          git push
+      - name: Prepara il sito
+        run: mkdir _site && cp home/index.html _site/
+      - uses: actions/upload-pages-artifact@v5
+      - id: pagina
+        uses: actions/deploy-pages@v5
+      # GitHub sospende i workflow programmati dopo 60 giorni senza attività: riabilitarlo azzera il conteggio.
+      - name: Mantieni attivo l'aggiornamento orario
+        if: always()
+        run: gh workflow enable home.yml
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}

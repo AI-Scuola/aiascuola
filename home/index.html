@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI a Scuola</title>
+<meta name="description" content="Software per chi lavora nelle scuole pubbliche italiane. I dati restano sul computer.">
+<style>
+:root {
+  color-scheme: light dark;
+  --fondo: #f6f7f3; --foglio: #fff; --testo: #1c2723; --tenue: #55635d;
+  --bordo: #c9d1cb; --accento: #1d5c48; --lavagna: #1f4438;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fondo: #141a18; --foglio: #1e2723; --testo: #e8ede9; --tenue: #a6b4ad;
+    --bordo: #3a4842; --accento: #8fd0b5; --lavagna: #1b382f;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--fondo); color: var(--testo); font: 1.0625rem/1.5 "Segoe UI", system-ui, sans-serif; }
+.largo { max-width: 68rem; margin: 0 auto; padding-inline: clamp(1rem, 4vw, 2.5rem); }
+header { background: var(--lavagna); color: #f3f6f1; padding-block: clamp(2rem, 6vw, 3.5rem); }
+h1 { margin: 0 0 .5rem; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.1; }
+header p { margin: 0; max-width: 38rem; font-size: 1.1875rem; color: #d5e0d9; }
+section { display: grid; grid-template-columns: 15rem 1fr; gap: 1.25rem 2.5rem; padding-block: 2.25rem; }
+section + section { border-top: 1px solid var(--bordo); }
+h2 { margin: 0 0 .375rem; font-size: 1.375rem; line-height: 1.25; }
+.figura p { margin: 0; color: var(--tenue); font-size: 1rem; }
+ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); gap: 1rem; }
+.bottone {
+  display: flex; flex-direction: column; gap: .375rem; height: 100%; padding: 1.125rem 1.25rem;
+  background: var(--foglio); color: inherit; text-decoration: none;
+  border: 1px solid var(--bordo); border-radius: 8px; transition: border-color .15s;
+}
+.bottone strong { font-size: 1.1875rem; line-height: 1.3; color: var(--accento); }
+.bottone:hover { border-color: var(--accento); }
+.bottone:hover strong { text-decoration: underline; text-underline-offset: .2em; }
+.bottone:active { background: var(--fondo); }
+a:focus-visible { outline: 3px solid var(--accento); outline-offset: 3px; }
+.per { margin-top: auto; padding-top: .5rem; color: var(--tenue); font-size: .9375rem; }
+footer { border-top: 1px solid var(--bordo); padding-block: 1.5rem 2.5rem; color: var(--tenue); font-size: 1rem; }
+footer a { color: var(--accento); }
+@media (max-width: 48rem) { section { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+<header><div class="largo">
+  <h1>AI a Scuola</h1>
+  <p>Software per chi lavora nelle scuole pubbliche italiane. Funzionano soprattutto offline e i dati restano sul computer.</p>
+</div></header>
+<main class="largo">
+<!-- software:inizio -->
+<section aria-labelledby="amministrativi">
+  <div class="figura">
+    <h2 id="amministrativi">Amministrativi</h2>
+    <p>Software per gli assistenti amministrativi e il DSGA: scadenze, modelli di documenti e controllo dei dati.</p>
+  </div>
+  <ul>
+    <li><a class="bottone" href="https://github.com/AI-Scuola/anonimizzatore-domande">
+      <strong>Anonimizzatore Domande</strong>
+      <span class="sintesi">Sostituisce i dati personali nelle domande dei docenti, per preparare con un&#39;AI le richieste di verifica dei titoli, e poi li ripristina.</span>
+      <span class="per">Per: Amministrativi</span>
+    </a></li>
+    <li><a class="bottone" href="https://github.com/AI-Scuola/anonimizzatore-studenti">
+      <strong>Anonimizzatore Studenti</strong>
+      <span class="sintesi">Sostituisce nomi e date degli studenti con codici, per usare un&#39;AI senza condividere i dati, e poi li ripristina.</span>
+      <span class="per">Per: Amministrativi</span>
+    </a></li>
+  </ul>
+</section>
+<section aria-labelledby="dirigenti">
+  <div class="figura">
+    <h2 id="dirigenti">Dirigenti</h2>
+    <p>Software per il dirigente scolastico e i suoi collaboratori: sostituzioni, impegni e circolari.</p>
+  </div>
+  <ul>
+    <li><a class="bottone" href="https://github.com/AI-Scuola/regia-schermo">
+      <strong>Regia Schermo</strong>
+      <span class="sintesi">Alterna Rai News 24 e un calendario Google su uno schermo esterno.</span>
+      <span class="per">Per: Dirigenti</span>
+    </a></li>
+    <li><a class="bottone" href="https://github.com/AI-Scuola/verbali-riunioni">
+      <strong>Verbali Riunioni</strong>
+      <span class="sintesi">Dalla registrazione di una riunione scolastica al verbale in Word, con i nomi protetti.</span>
+      <span class="per">Per: Dirigenti</span>
+    </a></li>
+  </ul>
+</section>
+<!-- software:fine -->
+</main>
+<footer><div class="largo">Ogni bottone apre la pagina del software su GitHub, con le istruzioni per scaricarlo. <a href="https://github.com/AI-Scuola/aiascuola">Vai al progetto AI a Scuola</a></div></footer>
+</body>
+</html>
