@@ -3,56 +3,133 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AI a Scuola</title>
+<title>AI a Scuola – Liceo Norberto Rosa</title>
 <meta name="description" content="Software per chi lavora nelle scuole pubbliche italiane. I dati restano sul computer.">
 <style>
 :root {
-  color-scheme: light dark;
-  --fondo: #f6f7f3; --foglio: #fff; --testo: #1c2723; --tenue: #55635d;
-  --bordo: #c9d1cb; --accento: #1d5c48; --lavagna: #1f4438;
-}
-@media (prefers-color-scheme: dark) {
-  :root {
-    --fondo: #141a18; --foglio: #1e2723; --testo: #e8ede9; --tenue: #a6b4ad;
-    --bordo: #3a4842; --accento: #8fd0b5; --lavagna: #1b382f;
-  }
+  color-scheme: light;
+  --notte: #0b1733; --petrolio: #125e72; --testo: #17324d; --tenue: #455b71;
+  --titoli: "Century Gothic", "URW Gothic", "ITC Avant Garde Gothic", Questrial, Futura, "Segoe UI", sans-serif;
 }
 * { box-sizing: border-box; }
-body { margin: 0; background: var(--fondo); color: var(--testo); font: 1.0625rem/1.5 "Segoe UI", system-ui, sans-serif; }
-.largo { max-width: 68rem; margin: 0 auto; padding-inline: clamp(1rem, 4vw, 2.5rem); }
-header { background: var(--lavagna); color: #f3f6f1; padding-block: clamp(2rem, 6vw, 3.5rem); }
-h1 { margin: 0 0 .5rem; font-size: clamp(2rem, 6vw, 3rem); line-height: 1.1; }
-header p { margin: 0; max-width: 38rem; font-size: 1.1875rem; color: #d5e0d9; }
-section { display: grid; grid-template-columns: 15rem 1fr; gap: 1.25rem 2.5rem; padding-block: 2.25rem; }
-section + section { border-top: 1px solid var(--bordo); }
-h2 { margin: 0 0 .375rem; font-size: 1.375rem; line-height: 1.25; }
-.figura p { margin: 0; color: var(--tenue); font-size: 1rem; }
-ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr)); gap: 1rem; }
-.bottone {
-  display: flex; flex-direction: column; gap: .375rem; height: 100%; padding: 1.125rem 1.25rem;
-  background: var(--foglio); color: inherit; text-decoration: none;
-  border: 1px solid var(--bordo); border-radius: 8px; transition: border-color .15s;
+html { scroll-behavior: smooth; }
+body { margin: 0; background: #fff; color: var(--testo); font: 1.0625rem/1.5 "Titillium Web", "Segoe UI", system-ui, sans-serif; }
+h1, h2, .bottone strong { font-family: var(--titoli); font-weight: 700; }
+.largo { width: 100%; max-width: 72rem; margin: 0 auto; padding-inline: clamp(1rem, 4vw, 2.5rem); }
+a:focus-visible { outline: 3px solid #ff3db0; outline-offset: 3px; }
+
+.barra .largo { display: flex; align-items: center; justify-content: space-between; gap: 1rem; padding-block: .875rem; }
+.barra img { display: block; height: 3.5rem; width: auto; }
+.barra a { color: var(--petrolio); font-weight: 600; }
+
+.testata { position: relative; overflow: hidden; color: #fff; background: linear-gradient(#0b1733 25%, #14527c 62%, #7cc6dc); }
+.testata .largo { position: relative; z-index: 1; display: grid; grid-template-columns: 1fr minmax(0, 30rem); gap: 2rem; padding-block: 2.5rem; }
+.testata h1 { margin: 2rem 0 1rem; font-size: clamp(2.5rem, 6vw, 4.25rem); line-height: 1.02; text-transform: uppercase; }
+.testata p { margin: 0; max-width: 27rem; font-size: 1.25rem; }
+.profilo { position: absolute; inset: auto 0 0; width: 100%; height: 13rem; }
+.rete { position: relative; aspect-ratio: 400 / 360; }
+.rete > svg { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.disco {
+  display: grid; place-items: center; width: var(--lato, 4rem); height: var(--lato, 4rem); flex: none;
+  border-radius: 50%; background: var(--colore);
 }
-.bottone strong { font-size: 1.1875rem; line-height: 1.3; color: var(--accento); }
-.bottone:hover { border-color: var(--accento); }
+.disco svg { width: 54%; fill: none; stroke: var(--notte); stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+.nodo {
+  --lato: 5.25rem; position: absolute; display: grid; justify-items: center; width: 8.5rem;
+  margin-left: -4.25rem; margin-top: -2.625rem; text-decoration: none;
+}
+.nodo .disco { border: 5px solid #fff; transition: transform .15s; }
+.nodo > span:last-child {
+  margin-top: -.375rem; padding: .125rem .5rem; background: #fff; color: var(--petrolio);
+  font-weight: 600; font-size: .9375rem; line-height: 1.2; text-align: center;
+}
+.nodo:hover .disco { transform: scale(1.08); }
+.nodo:hover > span:last-child { text-decoration: underline; }
+
+main { padding-block: 1.5rem; }
+section { position: relative; display: grid; grid-template-columns: 17rem 1fr; gap: 1.25rem 2.5rem; padding-block: 2rem; }
+/* Il filo della rete continua tra una figura e l'altra */
+section:not(:last-child)::before { content: ""; position: absolute; left: calc(2rem - 1.5px); top: 4rem; bottom: -4rem; width: 3px; background: #cfdde3; }
+.figura { position: relative; display: grid; grid-template-columns: auto 1fr; gap: 0 1rem; align-content: start; }
+.figura .disco { grid-row: span 2; }
+h2 { margin: 0 0 .25rem; font-size: 1.375rem; line-height: 1.2; color: var(--petrolio); scroll-margin-top: 3rem; overflow-wrap: break-word; min-width: 0; }
+.figura p { margin: 0; color: var(--tenue); font-size: 1rem; }
+ul { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr)); gap: 1.25rem; }
+.bottone {
+  display: flex; flex-direction: column; gap: .375rem; height: 100%; padding: 1.25rem;
+  background: #fff; color: inherit; text-decoration: none;
+  border-radius: 4px; box-shadow: 0 2px 7px rgb(0 0 0 / .17); transition: box-shadow .15s;
+}
+.bottone strong { font-size: 1.1875rem; line-height: 1.3; color: var(--petrolio); }
+.bottone:hover { box-shadow: 0 0 0 2px var(--petrolio), 0 4px 12px rgb(0 0 0 / .2); }
 .bottone:hover strong { text-decoration: underline; text-underline-offset: .2em; }
-.bottone:active { background: var(--fondo); }
-a:focus-visible { outline: 3px solid var(--accento); outline-offset: 3px; }
 .per { margin-top: auto; padding-top: .5rem; color: var(--tenue); font-size: .9375rem; }
-footer { border-top: 1px solid var(--bordo); padding-block: 1.5rem 2.5rem; color: var(--tenue); font-size: 1rem; }
-footer a { color: var(--accento); }
-@media (max-width: 48rem) { section { grid-template-columns: 1fr; } }
+
+footer { background: var(--petrolio); color: #fff; }
+footer .largo { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .75rem 2rem; padding-block: 1.75rem; }
+footer p { margin: 0; }
+footer a { color: #fff; }
+footer a:focus-visible { outline-color: #fff; }
+@media (max-width: 56rem) {
+  .testata .largo { grid-template-columns: 1fr; gap: 1.5rem; padding-block: 1.5rem; }
+  .testata h1 { margin-top: .5rem; }
+  .raggio { display: none; }
+  .rete { width: 100%; max-width: 30rem; margin-inline: auto; }
+  section { grid-template-columns: 1fr; }
+  section:not(:last-child)::before { display: none; }
+}
+@media (max-width: 30rem) {
+  .barra img { height: 2.75rem; }
+  .nodo { --lato: 3.75rem; width: 6.75rem; margin-left: -3.375rem; margin-top: -1.875rem; }
+  .nodo .disco { border-width: 4px; }
+  .nodo > span:last-child { font-size: .8125rem; padding-inline: .25rem; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
 </style>
 </head>
 <body>
-<header><div class="largo">
-  <h1>AI a Scuola</h1>
-  <p>Software per chi lavora nelle scuole pubbliche italiane. Funzionano soprattutto offline e i dati restano sul computer.</p>
-</div></header>
+<div class="barra"><div class="largo">
+  <a href="https://www.liceonorbertorosa.edu.it/"><img src="logo.png" alt="Liceo Norberto Rosa"></a>
+  <a href="https://github.com/AI-Scuola/aiascuola">Progetto su GitHub</a>
+</div></div>
+<header class="testata">
+  <svg class="profilo" viewBox="0 0 1200 210" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+    <!-- Arco di Augusto -->
+    <path fill="#ff9f05" d="M520 40h190v170h-42v-70a53 53 0 0 0-106 0v70h-42z"/>
+    <path fill="#ff5206" d="M552 210v-70a63 63 0 0 1 126 0v70h-10v-70a53 53 0 0 0-106 0v70z"/>
+    <path fill="#cc2600" d="M508 70h214l-8 16H516zM512 34h206v8H512z"/>
+    <!-- Montagna -->
+    <path fill="#125e72" d="M640 210 790 140l70-22 60-48 34-12 32-44 30 34 44 20 50 54 90 26v62z"/>
+    <path fill="#8bb0bf" d="m986 14 30 34-24 26-30-4-42 34-60 14 60-48 34-12z"/>
+    <path fill="#3f8499" d="m1060 68 50 54 90 26v62H980l50-70z"/>
+    <!-- Sacra di San Michele -->
+    <path fill="#8ab93f" d="M0 130h60V84h52v-8h40V42l38-20 38 20v34h26v60l76 34 60 40H0z"/>
+    <path fill="#5a931b" d="M152 42l38-20 38 20v94h-76zM0 150l60-20h54l30 14h130l90 40 30 26H0z"/>
+    <path fill="#8ab93f" d="M180 136V92a10 10 0 0 1 20 0v44zM186 66V54a4 4 0 0 1 8 0v12z"/>
+  </svg>
+  <div class="largo">
+    <div>
+      <h1>AI a Scuola</h1>
+      <p>Software per chi lavora nelle scuole pubbliche italiane. Funzionano soprattutto offline e i dati restano sul computer.</p>
+    </div>
+    <nav class="rete" aria-label="Figure della scuola">
+      <svg viewBox="0 0 400 360" aria-hidden="true">
+        <path fill="none" stroke="#fff" stroke-width="4" d="M65 60 200 95 335 55M65 60 75 185 205 220 330 180 335 55M75 185 70 305 205 220 335 300 330 180M200 95 75 185M200 95 205 220M200 95 330 180M65 60-60-60M75 185-900 270M335 55 420-80M335 55 900-40M330 180 900 60M335 300 900 420M335 300 400 460M70 305 0 460M70 305-900 560M205 220 190 460"/>
+        <path class="raggio" fill="none" stroke="#fff" stroke-width="4" d="M200 95 170-80"/>
+        <path fill="#fff" d="M65 51a9 9 0 1 0 .1 0zM200 86a9 9 0 1 0 .1 0zM335 46a9 9 0 1 0 .1 0zM75 176a9 9 0 1 0 .1 0zM205 211a9 9 0 1 0 .1 0zM330 171a9 9 0 1 0 .1 0zM70 296a9 9 0 1 0 .1 0zM335 291a9 9 0 1 0 .1 0z"/>
+      </svg>
+<!-- rete:inizio -->
+<!-- rete:fine -->
+    </nav>
+  </div>
+</header>
 <main class="largo">
 <!-- software:inizio -->
 <!-- software:fine -->
 </main>
-<footer><div class="largo">Ogni bottone apre la pagina del software su GitHub, con le istruzioni per scaricarlo. <a href="https://github.com/AI-Scuola/aiascuola">Vai al progetto AI a Scuola</a></div></footer>
+<footer><div class="largo">
+  <p>I bottoni dei software aprono la loro pagina su GitHub, con le istruzioni per scaricarlo.</p>
+  <p><a href="https://www.liceonorbertorosa.edu.it/">Sito del Liceo Norberto Rosa</a></p>
+</div></footer>
 </body>
 </html>

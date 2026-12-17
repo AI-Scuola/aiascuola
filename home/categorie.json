@@ -1,9 +1,51 @@
 [
-  { "etichetta": "docenti", "nome": "Docenti", "descrizione": "Software per la didattica, le verifiche e la valutazione." },
-  { "etichetta": "docenti-sostegno", "nome": "Docenti di sostegno", "descrizione": "Software per il supporto al PEI, i materiali semplificati e le osservazioni." },
-  { "etichetta": "tecnici-laboratorio", "nome": "Tecnici di laboratorio", "descrizione": "Software per gli assistenti tecnici: inventario, manutenzioni e prenotazione dei laboratori." },
-  { "etichetta": "collaboratori-scolastici", "nome": "Collaboratori scolastici", "descrizione": "Software per il personale ausiliario: turni, visitatori e segnalazioni." },
-  { "etichetta": "amministrativi", "nome": "Amministrativi", "descrizione": "Software per gli assistenti amministrativi e il DSGA: scadenze, modelli di documenti e controllo dei dati." },
-  { "etichetta": "dirigenti", "nome": "Dirigenti", "descrizione": "Software per il dirigente scolastico e i suoi collaboratori: sostituzioni, impegni e circolari." },
-  { "etichetta": "comuni", "nome": "Comuni", "descrizione": "Software utili a più figure della scuola." }
+  {
+    "etichetta": "docenti",
+    "nome": "Docenti",
+    "descrizione": "Software per la didattica, le verifiche e la valutazione.",
+    "colore": "#22a7ff",
+    "icona": "M12 6c-2-1.6-5-2-9-2v14c4 0 7 .4 9 2 2-1.6 5-2 9-2V4c-4 0-7 .4-9 2zM12 6v14"
+  },
+  {
+    "etichetta": "docenti-sostegno",
+    "nome": "Docenti di sostegno",
+    "descrizione": "Software per il supporto al PEI, i materiali semplificati e le osservazioni.",
+    "colore": "#ff3db0",
+    "icona": "M12 20C5 15 3 12 3 8.5A4.5 4.5 0 0 1 12 7a4.5 4.5 0 0 1 9 1.5C21 12 19 15 12 20z"
+  },
+  {
+    "etichetta": "tecnici-laboratorio",
+    "nome": "Tecnici di laboratorio",
+    "descrizione": "Software per gli assistenti tecnici: inventario, manutenzioni e prenotazione dei laboratori.",
+    "colore": "#55d010",
+    "icona": "M9 3h6M10 3v6L4.5 18.5A1.7 1.7 0 0 0 6 21h12a1.7 1.7 0 0 0 1.5-2.5L14 9V3M7 15h10"
+  },
+  {
+    "etichetta": "collaboratori-scolastici",
+    "nome": "Collaboratori scolastici",
+    "descrizione": "Software per il personale ausiliario: turni, visitatori e segnalazioni.",
+    "colore": "#ffa005",
+    "icona": "M13 8.5a4.5 4.5 0 1 0-4.5 4.5A4.5 4.5 0 0 0 13 8.5zM11.7 11.7 21 21M17 17l2.5-2.5"
+  },
+  {
+    "etichetta": "amministrativi",
+    "nome": "Amministrativi",
+    "descrizione": "Software per gli assistenti amministrativi e il DSGA: scadenze, modelli di documenti e controllo dei dati.",
+    "colore": "#ffe400",
+    "icona": "M6 3h8l4 4v14H6zM14 3v4h4M9 12h6M9 16h6"
+  },
+  {
+    "etichetta": "dirigenti",
+    "nome": "Dirigenti",
+    "descrizione": "Software per il dirigente scolastico e i suoi collaboratori: sostituzioni, impegni e circolari.",
+    "colore": "#ff6a2b",
+    "icona": "M4 6h16v14H4zM4 10h16M8 3v4M16 3v4M8 14h3M14 14h2"
+  },
+  {
+    "etichetta": "comuni",
+    "nome": "Comuni",
+    "descrizione": "Software utili a più figure della scuola.",
+    "colore": "#5fd3d6",
+    "icona": "M9 11a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zM2.5 20c0-4 3-6 6.5-6s6.5 2 6.5 6M16 4.5a3.5 3.5 0 0 1 0 6M18 14.5c2.2.8 3.5 2.6 3.5 5.5"
+  }
 ]

@@ -41,7 +41,7 @@ jobs:
           git pull --rebase
           git push
       - name: Prepara il sito
-        run: mkdir _site && cp home/index.html _site/
+        run: mkdir _site && cp home/index.html home/logo.png _site/
       - uses: actions/upload-pages-artifact@v5
       - id: pagina
         uses: actions/deploy-pages@v5

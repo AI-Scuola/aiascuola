@@ -65,20 +65,41 @@ const software = (await scaricaRepository())
   .sort((a, b) => a.nome.localeCompare(b.nome, 'it'));
 
 // Home page
-const gruppi = categorie
+// I servizi del liceo (servizi.json) non sono repository: compaiono solo qui, per primi.
+const servizi = {
+  etichetta: 'servizi',
+  nome: 'Servizi del liceo',
+  descrizione: 'Siti della scuola utili al lavoro di ogni giorno.',
+  colore: '#b79cff',
+  icona: 'M4 6h16v14H4zM4 10h16M8 3v4M16 3v4M9 15l2 2 4-4',
+  voci: JSON.parse(await leggi('home/servizi.json')),
+};
+const gruppi = [servizi, ...categorie
   .map((c) => ({ ...c, voci: software.filter((s) => s.categorie.includes(c)) }))
   .concat({
     etichetta: 'altri',
     nome: 'Altri software',
     descrizione: 'Software non ancora assegnati a una figura.',
+    colore: '#b9cbd6',
+    icona: 'M4 4h6v6H4zM14 4h6v6h-6zM4 14h6v6H4zM14 14h6v6h-6z',
     voci: software.filter((s) => !s.categorie.length),
-  })
+  })]
   .filter((g) => g.voci.length);
 
 const perChi = (s) => s.categorie.map((c) => c.nome).join(', ') || 'Da definire';
 
+const disco = (g) => `<span class="disco" style="--colore:${g.colore}"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="${g.icona}"/></svg></span>`;
+
+// Nodi della rete in testata, nell'ordine in cui si riempiono. Coordinate del disegno 400x360 in modello.html.
+const NODI = [[65, 60], [330, 180], [205, 220], [335, 55], [70, 305], [200, 95], [75, 185], [335, 300], [200, 330]];
+const rete = gruppi.map((g, i) => {
+  const [x, y] = NODI[i % NODI.length];
+  return `<a class="nodo" href="#${g.etichetta}" style="left:${x / 4}%;top:${+(y / 3.6).toFixed(2)}%">${disco(g)}<span>${html(g.nome)}</span></a>`;
+}).join('\n');
+
 const sezioni = gruppi.map((g) => `<section aria-labelledby="${g.etichetta}">
   <div class="figura">
+    ${disco(g)}
     <h2 id="${g.etichetta}">${html(g.nome)}</h2>
     <p>${html(g.descrizione)}</p>
   </div>
@@ -86,11 +107,11 @@ const sezioni = gruppi.map((g) => `<section aria-labelledby="${g.etichetta}">
 ${g.voci.map((s) => `    <li><a class="bottone" href="${html(s.url)}">
       <strong>${html(s.nome)}</strong>
       <span class="sintesi">${html(s.sintesi)}</span>
-      <span class="per">Per: ${html(perChi(s))}</span>
-    </a></li>`).join('\n')}
+${s.categorie ? `      <span class="per">Per: ${html(perChi(s))}</span>\n` : ''}    </a></li>`).join('\n')}
   </ul>
 </section>`).join('\n');
-await scrivi('home/index.html', inserisci(await leggi('home/modello.html'), 'software', sezioni));
+const pagina = inserisci(await leggi('home/modello.html'), 'rete', rete);
+await scrivi('home/index.html', inserisci(pagina, 'software', sezioni));
 
 // README principale
 const tabellaCategorie = ['| Cartella | Contenuto |', '|---|---|',
@@ -113,5 +134,5 @@ for (const c of categorie) {
   await scrivi(`${c.etichetta}/README.md`, `# ${c.nome}\n\n${c.descrizione}\n\n${elenco}\n`);
 }
 
-console.log(`${software.length} software in ${gruppi.length} categorie.`);
+console.log(`${software.length} software in ${gruppi.length - 1} categorie.`);
 for (const s of software.filter((s) => !s.categorie.length)) console.log(`Senza etichetta di categoria: ${s.nome}`);
