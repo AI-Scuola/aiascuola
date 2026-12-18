@@ -31,8 +31,9 @@ Ogni software ha il proprio repository. Questo è l'indice: ogni cartella corris
 | [Anonimizzatore Domande](https://github.com/AI-Scuola/anonimizzatore-domande) | Sostituisce i dati personali nelle domande dei docenti, per preparare con un'AI le richieste di verifica dei titoli, e poi li ripristina. | [Amministrativi](amministrativi/) | [Scarica](https://github.com/AI-Scuola/anonimizzatore-domande/archive/refs/heads/main.zip) |
 | [Anonimizzatore Pdf](https://github.com/AI-Scuola/anonimizzatore-pdf) | Trova i nomi di persona in un PDF, anche scansionato, e li oscura in modo permanente. | [Dirigenti](dirigenti/) | [Scarica](https://github.com/AI-Scuola/anonimizzatore-pdf/archive/refs/heads/main.zip) |
 | [Anonimizzatore Studenti](https://github.com/AI-Scuola/anonimizzatore-studenti) | Sostituisce nomi e date degli studenti con codici, per usare un'AI senza condividere i dati, e poi li ripristina. | [Amministrativi](amministrativi/) | [Scarica](https://github.com/AI-Scuola/anonimizzatore-studenti/archive/refs/heads/main.zip) |
+| [Orario Supplenze](https://github.com/AI-Scuola/orario-supplenze) | Propone le sostituzioni dei docenti assenti a partire dall'orario e prepara le comunicazioni per i docenti. | [Dirigenti](dirigenti/) | [Scarica](https://github.com/AI-Scuola/orario-supplenze/archive/refs/heads/main.zip) |
 | [Regia Schermo](https://github.com/AI-Scuola/regia-schermo) | Alterna Rai News 24 e un calendario Google su uno schermo esterno. | [Dirigenti](dirigenti/) | [Scarica](https://github.com/AI-Scuola/regia-schermo/archive/refs/heads/main.zip) |
-| [Verbali Riunioni](https://github.com/AI-Scuola/verbali-riunioni) | Dalla registrazione di una riunione scolastica al verbale in Word, con i nomi protetti. | [Dirigenti](dirigenti/) | [Scarica](https://github.com/AI-Scuola/verbali-riunioni/archive/refs/heads/main.zip) |
+| [Verbali Riunioni](https://github.com/AI-Scuola/verbali-riunioni) | Registra una riunione scolastica, la trascrive sul computer riconoscendo chi parla e la esporta in Word. | [Dirigenti](dirigenti/) | [Scarica](https://github.com/AI-Scuola/verbali-riunioni/archive/refs/heads/main.zip) |
 
 <!-- software:fine -->
 
