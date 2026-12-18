@@ -71,3 +71,11 @@ Vale per questo repository e per quelli dei software. Su ogni computer, dopo ave
 - Per fare un commit senza sincronizzare, da Git Bash: `SENZA_SYNC=1 git commit`.
 
 ## Credits e Licenze
+
+Copyright © 2026 Enrico Bassi e Liceo Norberto Rosa.
+
+Questo repository (indice, home page, immagine coordinata e script di sincronizzazione) è distribuito con licenza [EUPL-1.2](LICENSE) (European Union Public Licence). Il testo ufficiale in italiano è su [Joinup](https://joinup.ec.europa.eu/collection/eupl/eupl-text-eupl-12).
+
+Ogni software ha la propria licenza, indicata nel suo repository: EUPL-1.2 per tutti, tranne [Anonimizzatore PDF](https://github.com/AI-Scuola/anonimizzatore-pdf), che è AGPL-3.0 perché usa PyMuPDF.
+
+La licenza non riguarda il logo del Liceo Norberto Rosa, né il carattere Titillium Web (SIL Open Font License, testo in `immagine-coordinata/font/LICENZA-OFL.txt`).
