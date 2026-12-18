@@ -1,5 +1,7 @@
 # AI a Scuola
 
+**Autori:** Enrico Bassi e Liceo Norberto Rosa
+
 Una collezione di software local first, che funzionano principalmente offline, per facilitare le attività lavorative all'interno delle scuole pubbliche italiane. Il progetto nasce da un percorso di formazione organizzato al Liceo Classico e Scienze Umane N.Rosa (Susa) e Liceo Scientifico e Artistico Statale Norberto Rosa (Bussoleno).
 
 **[Apri la home page](https://ai-scuola.github.io/aiascuola/)**: un bottone per ogni software, divisi per figura.
